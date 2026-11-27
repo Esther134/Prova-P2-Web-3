@@ -82,6 +82,10 @@ body {
   min-width: 240px;
 }
 
+.table tbody td:first-child {
+  min-width: 150px;
+}
+
 @keyframes fadeInRow {
   from {
     opacity: 0;
