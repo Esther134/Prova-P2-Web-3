@@ -1,0 +1,105 @@
+:root {
+  --app-bg: #f4f6fa;
+  --app-border: #e2e8f0;
+  --app-readonly-bg: #f1f5f9;
+  --app-text-muted: #475569;
+  --app-primary: #1d4ed8;
+}
+
+body {
+  background-color: var(--app-bg);
+  color: #0f172a;
+  min-height: 100vh;
+}
+
+.app-header {
+  border-color: var(--app-border) !important;
+}
+
+.app-card {
+  border-radius: 0.75rem;
+  border: 1px solid var(--app-border) !important;
+  overflow: hidden;
+}
+
+.section-label {
+  font-size: 0.78rem;
+  letter-spacing: 0.05em;
+}
+
+.form-label {
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: #1e293b;
+}
+
+.form-control {
+  border-color: #cbd5e1;
+  padding-top: 0.55rem;
+  padding-bottom: 0.55rem;
+}
+
+.form-control:focus {
+  border-color: var(--app-primary);
+  box-shadow: 0 0 0 0.2rem rgba(29, 78, 216, 0.15);
+}
+
+.form-control[readonly] {
+  background-color: var(--app-readonly-bg);
+  color: #334155;
+  cursor: default;
+}
+
+.status-cep-sucesso {
+  color: #15803d;
+  font-weight: 500;
+}
+
+.status-cep-erro {
+  color: #b91c1c;
+  font-weight: 500;
+}
+
+.table thead th {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--app-text-muted);
+  padding: 0.85rem 1rem;
+  white-space: nowrap;
+}
+
+.table tbody td {
+  padding: 0.85rem 1rem;
+  font-size: 0.92rem;
+}
+
+.table tbody tr {
+  animation: fadeInRow 0.2s ease-out;
+}
+
+.col-endereco {
+  min-width: 240px;
+}
+
+@keyframes fadeInRow {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 576px) {
+  .card-body.p-4 {
+    padding: 1.25rem !important;
+  }
+
+  .card-header.px-4 {
+    padding-left: 1.25rem !important;
+    padding-right: 1.25rem !important;
+  }
+}
